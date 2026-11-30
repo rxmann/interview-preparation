@@ -6,10 +6,10 @@
 
 | Topic | File | Status |
 |---|---|---|
-| Caching Overview | [caching.md](caching.md) | ✓ (stub — to be replaced with database/08-caching.md) |
-| Cache Patterns (Aside, Read-through, Write-through, Write-behind) | [cache-patterns.md](cache-patterns.md) | → database notes |
-| Cache Invalidation & TTL | [cache-invalidation.md](cache-invalidation.md) | → database notes |
-| Cache Failure Modes (Stampede, Penetration, Avalanche) | [cache-failure-modes.md](cache-failure-modes.md) | → database notes |
-| Distributed Locks | [distributed-locks.md](distributed-locks.md) | not yet written |
-| Redis | [redis.md](redis.md) | → database notes |
-| Local vs Distributed Cache | [local-vs-distributed.md](local-vs-distributed.md) | not yet written |
+| Overview & layers | [caching.md](caching.md) | ✓ |
+| Cache-aside, read-through, write-through, write-back, write-around | [cache-patterns.md](cache-patterns.md) | ✓ |
+| TTL, explicit deletion, event-driven, versioned keys | [cache-invalidation.md](cache-invalidation.md) | ✓ |
+| Stampede, penetration, avalanche, eviction policies | [cache-failure-modes.md](cache-failure-modes.md) | ✓ |
+| Redis vs Memcached, eviction config | [redis.md](redis.md) | ✓ |
+| In-process vs shared cache, two-level caching | [local-vs-distributed.md](local-vs-distributed.md) | ✓ |
+| Redis SETNX locking, failure cases | [distributed-locks.md](distributed-locks.md) | ✓ |
